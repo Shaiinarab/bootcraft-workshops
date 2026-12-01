@@ -21,7 +21,9 @@ A student-led, hands-on workshop series for understanding firmware, disks, opera
 
 Installing an operating system should not feel like following a mysterious recipe. BOOTCRAFT makes the hidden path visible: power-on, firmware, boot manager, kernel, and userspace. Participants learn how storage is laid out, how Windows and Linux start, how to install them safely, and how to reason about boot failures.
 
-The format is intentionally modular:
+The format is intentionally modular. The core pathway contains 7.5 hours of content and is split into **six 75-minute student-led sessions per cohort**, normally delivered as 2–3 meetings per week over 2–3 weeks. A 45–60 minute group session with the faculty adviser takes place every week.
+
+The target of 100 participants is cumulative across repeated cohorts during the semester, not a promise to host 100 people at once. A 12–16 person cohort is a planning target only; the actual cohort size, devices, room and safety staffing must be verified before dates are announced. Student facilitators may lead explanations, checklists and VM exercises, but qualified technical/safety supervision remains mandatory for any real disk-writing or firmware operation.
 
 | Session | Focus | Duration |
 |---|---|---:|
@@ -94,7 +96,7 @@ GitHub Pages URL: https://shaiinarab.github.io/bootcraft-workshops/\n\nThe workf
 
 This repository is the independent home of BOOTCRAFT. It is not a continuation or dependency of `workshop-zero`. The current website and planning documents are a first public foundation, not a claim that a university event has been approved or scheduled.
 
-Before announcing dates, organizers still need to confirm the host institution, room, lab devices, instructor team, supported OS images, and equipment recovery process.
+Before announcing dates, organizers still need to confirm the host institution, room, usable lab devices, instructor/safety team, supported OS images, and equipment recovery process. The shared Zand CE model keeps the formal core team below five people, uses student-led peer groups, and includes one weekly group adviser session. With a zero budget and fewer than 20 computers across the wider programme, stations must be rotated and offline/VM alternatives prepared. Venue and device availability remain unconfirmed until checked.
 
 ## Contributing
 
