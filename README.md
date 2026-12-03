@@ -21,17 +21,15 @@ A student-led, hands-on workshop series for understanding firmware, disks, opera
 
 Installing an operating system should not feel like following a mysterious recipe. BOOTCRAFT makes the hidden path visible: power-on, firmware, boot manager, kernel, and userspace. Participants learn how storage is laid out, how Windows and Linux start, how to install them safely, and how to reason about boot failures.
 
-The format is intentionally modular. The core pathway contains 7.5 hours of content and is split into **six 75-minute student-led sessions per cohort**, normally delivered as 2–3 meetings per week over 2–3 weeks. A 45–60 minute group session with the faculty adviser takes place every week.
+The format is competency-based and modular. Learners move through the essential modules in order, then choose optional advanced clinics based on their goals and prerequisites. There is no fixed number of sessions, hours, weeks, or completion deadline.
 
-The target of 100 participants is cumulative across repeated cohorts during the semester, not a promise to host 100 people at once. A 12–16 person cohort is a planning target only; the actual cohort size, devices, room and safety staffing must be verified before dates are announced. Student facilitators may lead explanations, checklists and VM exercises, but qualified technical/safety supervision remains mandatory for any real disk-writing or firmware operation.
+| Module | Focus | Evidence of learning |
+|---|---|---|
+| 01 — Under the System's Skin | Firmware, UEFI/BIOS, GPT/MBR, partitions, filesystems, boot media | Explain the boot chain and identify storage structures safely |
+| 02 — Install, Boot, Choose | Live media, Windows/Linux installation, boot managers, dual-boot concepts | Prepare trusted media and complete a supervised disposable-VM installation |
+| 03 — The Rescue Clinic (optional) | WinRE, GRUB recovery, diagnostics, backup and restore scenarios | Diagnose a simulated failure and document a safe recovery plan |
 
-| Session | Focus | Duration |
-|---|---|---:|
-| **01 — Under the System's Skin** | Firmware, UEFI/BIOS, GPT/MBR, partitions, filesystems, boot media | 3.5 h |
-| **02 — Install, Boot, Choose** | Live media, Windows/Linux installation, boot managers, dual-boot concepts | 4 h |
-| **03 — The Rescue Clinic** *(advanced)* | WinRE, GRUB recovery, diagnostics, backup and restore scenarios | 3 h |
-
-The first two are the core pathway. The third is an optional advanced clinic, not a prerequisite for the main series.
+The first two modules form the essential pathway. The rescue clinic is optional and requires the relevant safety prerequisites.
 
 ## Learning outcomes
 
